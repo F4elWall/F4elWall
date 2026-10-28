@@ -64,6 +64,6 @@ Eu pretendo focar em **Engenharia Reversa, Perícia Forense Digital e Threat Int
 
 ## 🚀 Filosofia
 
-> _ Tudo e todo contato com uma aplicação, qualquer que seja o objetivo, deixa um rastro. Quero sempre conseguir seguir esse traço"
+> _ Todo contato com uma aplicação, qualquer que seja o objetivo, deixa um rastro. Quero sempre conseguir seguir esse rastro"
 
 ---
